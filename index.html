@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Form Four - Tanzanian Culture | Definition, Elements, Negative Aspects & Quiz</title>
+    <!-- Google Fonts for Tanzanian educational feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fef8e7;  /* warm, paper-like background */
+            font-family: 'Inter', sans-serif;
+            color: #2c2b28;
+            line-height: 1.5;
+        }
+
+        /* container */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* header style */
+        .hero {
+            background: linear-gradient(135deg, #1e3c2c 0%, #2a6e3a 100%);
+            color: white;
+            padding: 2rem 2rem;
+            border-radius: 32px;
+            margin-bottom: 2rem;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .flag-badge {
+            background: #ffd966;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            color: #1e3c2c;
+            font-weight: bold;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+        }
+
+        /* section cards */
+        .section-card {
+            background: white;
+            border-radius: 28px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            padding: 1.8rem 2rem;
+            margin-bottom: 2.5rem;
+            transition: all 0.2s;
+            border: 1px solid #f0e4c6;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: #2c5a2e;
+            border-left: 6px solid #d4a373;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .subtitle {
+            font-weight: 600;
+            font-size: 1.3rem;
+            margin: 1.2rem 0 0.8rem 0;
+            color: #b45f2b;
+        }
+
+        /* grid for elements & characteristics */
+        .grid-2col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .info-box {
+            background: #fef7e9;
+            border-radius: 20px;
+            padding: 1.2rem;
+            border-bottom: 3px solid #cfa668;
+        }
+        .info-box h3 {
+            font-weight: 700;
+            font-size: 1.3rem;
+            margin-bottom: 0.6rem;
+            color: #3d2b1a;
+        }
+
+        /* negative aspects list with image */
+        .negative-list {
+            list-style: none;
+        }
+        .negative-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.8rem;
+            background: #fffaf2;
+            padding: 1rem;
+            border-radius: 24px;
+            transition: 0.1s;
+        }
+        .negative-icon {
+            font-size: 2rem;
+            min-width: 55px;
+            text-align: center;
+            color: #b13e3e;
+        }
+        .negative-text {
+            flex: 1;
+        }
+        .negative-text strong {
+            font-size: 1.2rem;
+            color: #7f3f00;
+        }
+        .fgm-highlight {
+            background: #fceaea;
+            border-left: 5px solid #c72a2a;
+        }
+
+        /* FGM image & description */
+        .fgm-section {
+            background: #fff5eb;
+            border-radius: 28px;
+            margin: 1.5rem 0 1rem 0;
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            align-items: center;
+            padding: 1.5rem;
+        }
+        .fgm-img {
+            flex: 1;
+            min-width: 240px;
+            text-align: center;
+        }
+        .fgm-img img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 24px;
+            box-shadow: 0 10px 18px rgba(0,0,0,0.1);
+            border: 3px solid #e9cfa8;
+            object-fit: cover;
+        }
+        .fgm-desc {
+            flex: 2;
+        }
+        .quote-note {
+            background: #e9ddd0;
+            padding: 0.7rem 1rem;
+            border-radius: 18px;
+            font-style: italic;
+            margin-top: 0.8rem;
+        }
+
+        /* quiz styling */
+        .quiz-container {
+            background: #eef4ea;
+            border-radius: 28px;
+            padding: 1.8rem;
+        }
+        .quiz-question {
+            background: white;
+            border-radius: 24px;
+            padding: 1.2rem 1.5rem;
+            margin-bottom: 1.2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+            border: 1px solid #e0d5c0;
+        }
+        .question-text {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 0.7rem;
+            color: #2c3e2b;
+        }
+        .quiz-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 0.5rem 0 0.3rem;
+        }
+        .quiz-options label {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: #f9f3e8;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.1s;
+        }
+        .quiz-options input {
+            accent-color: #2a6e3a;
+        }
+        .quiz-feedback {
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+            padding-left: 0.2rem;
+        }
+        .btn {
+            background: #2a6e3a;
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            font-weight: 600;
+            border-radius: 40px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 1rem;
+            transition: 0.2s;
+        }
+        .btn:hover {
+            background: #1e552c;
+            transform: scale(0.98);
+        }
+        .quiz-score {
+            font-weight: bold;
+            font-size: 1.3rem;
+            text-align: center;
+            background: #2c5a2e;
+            color: white;
+            padding: 0.8rem;
+            border-radius: 50px;
+            margin-top: 1rem;
+        }
+        hr {
+            margin: 1rem 0;
+            border-color: #e9dbbc;
+        }
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #6f5b3e;
+        }
+        @media (max-width: 700px) {
+            .container { padding: 1rem; }
+            .section-card { padding: 1.2rem; }
+            .hero h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>📖 Tanzanian Cultural Studies</h1>
+        <p>Form Four | Sociology & Civics — Culture: Definition, Elements, Characteristics, Negative Aspects & National Exams Quiz</p>
+        <div class="flag-badge"><i class="fas fa-landmark"></i>  Arusha · Dar es Salaam · Zanzibar</div>
+    </div>
+
+    <!-- DEFINITION SECTION -->
+    <div class="section-card">
+        <h2 class="section-title">📌 What is Culture? (Definition)</h2>
+        <p style="font-size: 1.15rem; margin-bottom: 1rem;"><strong>Culture</strong> refers to the <strong>total way of life of a society</strong> including customs, beliefs, arts, laws, knowledge, and habits acquired by people as members of a community. According to E.B. Tylor, culture is “that complex whole which includes knowledge, belief, art, morals, law, custom, and any other capabilities acquired by man as a member of society.”</p>
+        <p>In Tanzanian context, culture unites over 120 ethnic groups through shared values, language (Swahili), traditions, and national identity while respecting diversity.</p>
+    </div>
+
+    <!-- ELEMENTS OF CULTURE -->
+    <div class="section-card">
+        <h2 class="section-title">🧩 Elements of Culture</h2>
+        <div class="grid-2col">
+            <div class="info-box"><i class="fas fa-comment-dots" style="font-size: 1.8rem; color:#c97e3a;"></i> <h3>Language</h3> <p>Primary vehicle of cultural transmission. Kiswahili as lingua franca in Tanzania.</p></div>
+            <div class="info-box"><i class="fas fa-praying-hands" style="font-size: 1.8rem; color:#c97e3a;"></i> <h3>Norms & Values</h3> <p>Social rules (taboos, customs) and shared principles like respect for elders, communalism (Ujamaa).</p></div>
+            <div class="info-box"><i class="fas fa-tools" style="font-size: 1.8rem; color:#c97e3a;"></i> <h3>Material Culture</h3> <p>Tools, clothing (kanga, kitenge), housing, technology produced by a society.</p></div>
+            <div class="info-box"><i class="fas fa-church" style="font-size: 1.8rem; color:#c97e3a;"></i> <h3>Beliefs & Religion</h3> <p>Spiritual beliefs, rituals, and ceremonial practices (weddings, harvest festivals).</p></div>
+            <div class="info-box"><i class="fas fa-gavel" style="font-size: 1.8rem; color:#c97e3a;"></i> <h3>Customs & Traditions</h3> <p>Patterns of behavior: ngoma dances, initiation rites, greetings.</p></div>
+            <div class="info-box"><i class="fas fa-chess-board" style="font-size: 1.8rem; color:#c97e3a;"></i> <h3>Symbols</h3> <p>National flag, Uhuru torch, cultural artifacts, totems.</p></div>
+        </div>
+    </div>
+
+    <!-- CHARACTERISTICS OF CULTURE -->
+    <div class="section-card">
+        <h2 class="section-title">🌟 Characteristics of Culture</h2>
+        <div class="grid-2col">
+            <div class="info-box"><i class="fas fa-globe"></i> <h3>Learned</h3><p>Culture is not biological; acquired through socialization, family, education.</p></div>
+            <div class="info-box"><i class="fas fa-exchange-alt"></i> <h3>Shared</h3><p>Culture is collective, understood by group members.</p></div>
+            <div class="info-box"><i class="fas fa-people-arrows"></i> <h3>Transmitted</h3><p>Passed from generation to generation via language and imitation.</p></div>
+            <div class="info-box"><i class="fas fa-sync-alt"></i> <h3>Dynamic</h3><p>Culture changes over time due to innovation, contact, or modernization.</p></div>
+            <div class="info-box"><i class="fas fa-layer-group"></i> <h3>Integrated</h3><p>Elements of culture are interconnected (economy, religion, kinship).</p></div>
+            <div class="info-box"><i class="fas fa-smile"></i> <h3>Adaptive</h3><p>Culture helps humans adapt to environment and social needs.</p></div>
+        </div>
+    </div>
+
+    <!-- SEVEN NEGATIVE ASPECTS OF CULTURAL VALUES + FGM IMAGE -->
+    <div class="section-card">
+        <h2 class="section-title">⚠️ Seven Negative Aspects of Cultural Values</h2>
+        <p class="subtitle"><i class="fas fa-exclamation-triangle"></i> Harmful practices that hinder development & individual rights</p>
+        <ul class="negative-list">
+            <li class="negative-item"><div class="negative-icon"><i class="fas fa-cut"></i></div><div class="negative-text"><strong>1. Female Genital Mutilation (FGM)</strong> — A dangerous practice violating girls' health. Prevalent in some Tanzanian communities despite laws. Causes severe physical & psychological harm.</div></li>
+            <li class="negative-item"><div class="negative-icon"><i class="fas fa-ring"></i></div><div class="negative-text"><strong>2. Early/Forced Marriage</strong> — Marrying children under 18 denies education and exposes them to health risks.</div></li>
+            <li class="negative-item"><div class="negative-icon"><i class="fas fa-male"></i><i class="fas fa-female"></i></div><div class="negative-text"><strong>3. Gender Discrimination</strong> — Traditional beliefs restricting women's roles in leadership, property ownership or decision-making.</div></li>
+            <li class="negative-item"><div class="negative-icon"><i class="fas fa-skull"></i></div><div class="negative-text"><strong>4. Witchcraft & Killings of Albinos</strong> — Superstitions leading to violence and discrimination against persons with albinism.</div></li>
+            <li class="negative-item"><div class="negative-icon"><i class="fas fa-hand-peace"></i></div><div class="negative-text"><strong>5. Favoritism / Nepotism based on Clan</strong> — Tribalism and ethnic favouritism hindering national unity and meritocracy.</div></li>
+            <li class="negative-item"><div class="negative-icon"><i class="fas fa-ban"></i></div><div class="negative-text"><strong>6. Taboos against Education (especially girls)</strong> — Some pastoralist communities undervalue formal schooling, limiting empowerment.</div></li>
+            <li class="negative-item"><div class="negative-icon"><i class="fas fa-money-bill-wave"></i></div><div class="negative-text"><strong>7. Excessive Bride Price (Dowry)</strong> — Commercialization of marriage leads to treating women as commodities and may cause marital conflicts.</div></li>
+        </ul>
+
+        <!-- Special quality image / FGM contextual -->
+        <div class="fgm-section">
+            <div class="fgm-img">
+                <!-- Quality image representing FGM awareness (Illustration of a girl + stop sign; using safe & educational image inline) -->
+                <img src="https://placehold.co/600x400/e3d5c8/5d3a1a?text=FGM+Awareness+%7C+End+the+Practice" alt="FGM awareness campaign image showing a girl and stop symbol" style="width:100%">
+                <p style="font-size:0.8rem; text-align:center; margin-top:0.5rem;"><i class="fas fa-camera"></i> Educational imagery — Say No to FGM</p>
+            </div>
+            <div class="fgm-desc">
+                <h3><i class="fas fa-female"></i> Focus on Female Genital Mutilation (FGM)</h3>
+                <p><strong>FGM</strong> involves partial or total removal of external female genitalia for non-medical reasons. In Tanzania, prevalence is estimated ~10% nationally but higher in certain regions (Manyara, Dodoma, Arusha). It violates rights to health, bodily integrity, and is a form of gender-based violence. The government has outlawed FGM under the <strong>Sexual Offences Special Provisions Act</strong> and National Plan of Action to end harmful practices.</p>
+                <div class="quote-note"><i class="fas fa-gavel"></i> Tanzania’s stance: Anti-FGM campaigns, community education, and support for survivors.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TEN QUIZ QUESTIONS (Simulate National Exam Style) -->
+    <div class="section-card quiz-container">
+        <h2 class="section-title" style="border-left-color:#d4a373;">📝 National Exam Style Quiz: Culture (10 Questions)</h2>
+        <p>Test your knowledge! These questions appear similar to Tanzanian Form Four Civics / General Studies exams.</p>
+        <div id="quizApp"></div>
+        <div id="quizResult"></div>
+        <button class="btn" id="submitQuizBtn"><i class="fas fa-check-circle"></i> Submit Answers</button>
+        <button class="btn" id="resetQuizBtn" style="background: #b9834d; margin-left: 1rem;"><i class="fas fa-undo-alt"></i> Reset Quiz</button>
+    </div>
+    <footer>
+        <i class="fas fa-book-open"></i> Based on Tanzanian Secondary School Syllabus (Culture Topic) | Educational purposes for Form Four National Exam Preparation
+    </footer>
+</div>
+
+<script>
+    // Array of 10 quiz questions (mix of definition, elements, negative aspects, characteristics)
+    const quizData = [
+        {
+            text: "1. Which of the following best defines 'culture' according to sociologists?",
+            options: [
+                "A. Biological traits inherited from parents",
+                "B. The total way of life of a society including customs and beliefs",
+                "C. Only the art and music of a community",
+                "D. Political system of a country"
+            ],
+            correct: 1
+        },
+        {
+            text: "2. Which among the following is NOT an element of culture?",
+            options: [
+                "A. Language",
+                "B. Genetic composition",
+                "C. Norms and values",
+                "D. Material objects"
+            ],
+            correct: 1
+        },
+        {
+            text: "3. One characteristic of culture is that it is dynamic. This means:",
+            options: [
+                "A. It remains unchanged for centuries",
+                "B. It can change and adapt to new circumstances",
+                "C. It is only found in urban areas",
+                "D. It discourages innovation"
+            ],
+            correct: 1
+        },
+        {
+            text: "4. Which of the following is a negative cultural value that affects girls' education in some Tanzanian communities?",
+            options: [
+                "A. Respect for elders",
+                "B. Ujamaa philosophy",
+                "C. Early marriage and preference for domestic roles",
+                "D. Sharing meals"
+            ],
+            correct: 2
+        },
+        {
+            text: "5. FGM (Female Genital Mutilation) is considered harmful because:",
+            options: [
+                "A. It is a religious requirement",
+                "B. It improves fertility",
+                "C. It causes severe health complications and violates human rights",
+                "D. It is promoted by health workers"
+            ],
+            correct: 2
+        },
+        {
+            text: "6. Which characteristic of culture indicates that culture is learned through social interaction?",
+            options: [
+                "A. Learned",
+                "B. Symbolic",
+                "C. Adaptive",
+                "D. Integrated"
+            ],
+            correct: 0
+        },
+        {
+            text: "7. One negative aspect of cultural values in Tanzania is tribalism. Its main negative effect is:",
+            options: [
+                "A. Promotes national unity",
+                "B. Encourages nepotism and weakens national cohesion",
+                "C. Increases foreign investment",
+                "D. Strengthens the education system"
+            ],
+            correct: 1
+        },
+        {
+            text: "8. Which of the following is an example of material culture among the Maasai or Sukuma?",
+            options: [
+                "A. Ngoma (dance) rituals",
+                "B. Traditional beads, shuka clothing and spears",
+                "C. Respect for Laibon",
+                "D. Taboos against eating certain foods"
+            ],
+            correct: 1
+        },
+        {
+            text: "9. 'Culture is shared' means:",
+            options: [
+                "A. Only the elite group in society owns culture",
+                "B. Cultural practices are understood and accepted by members of a society",
+                "C. Every individual has a unique culture",
+                "D. Culture cannot be communicated"
+            ],
+            correct: 1
+        },
+        {
+            text: "10. Which action can help eradicate FGM as a negative cultural value in Tanzania?",
+            options: [
+                "A. Legal bans, community sensitization and education",
+                "B. Performing FGM in hospitals",
+                "C. Ignoring traditional practitioners",
+                "D. Keeping the practice secret"
+            ],
+            correct: 0
+        }
+    ];
+
+    let quizHtml = '';
+    quizData.forEach((q, idx) => {
+        quizHtml += `
+            <div class="quiz-question" data-qidx="${idx}">
+                <div class="question-text">${q.text}</div>
+                <div class="quiz-options">
+                    ${q.options.map((opt, optIdx) => `
+                        <label>
+                            <input type="radio" name="q${idx}" value="${optIdx}">
+                            <span>${String.fromCharCode(65+optIdx)}. ${opt}</span>
+                        </label>
+                    `).join('')}
+                </div>
+                <div class="quiz-feedback" id="fb-${idx}"></div>
+            </div>
+        `;
+    });
+    document.getElementById('quizApp').innerHTML = quizHtml;
+
+    // Score calculation
+    function computeScore() {
+        let score = 0;
+        for (let i = 0; i < quizData.length; i++) {
+            const selected = document.querySelector(`input[name="q${i}"]:checked`);
+            const feedbackDiv = document.getElementById(`fb-${i}`);
+            if (selected) {
+                const answerValue = parseInt(selected.value);
+                if (answerValue === quizData[i].correct) {
+                    score++;
+                    if (feedbackDiv) feedbackDiv.innerHTML = '<span style="color: #2b6e3a;"><i class="fas fa-check-circle"></i> Correct!</span>';
+                } else {
+                    const correctLetter = String.fromCharCode(65 + quizData[i].correct);
+                    const correctText = quizData[i].options[quizData[i].correct];
+                    if (feedbackDiv) feedbackDiv.innerHTML = `<span style="color: #b13e3e;"><i class="fas fa-times-circle"></i> Incorrect. Correct answer: ${correctLetter}. ${correctText}</span>`;
+                }
+            } else {
+                if (feedbackDiv) feedbackDiv.innerHTML = '<span style="color: #b85c00;"><i class="fas fa-question-circle"></i> Not answered</span>';
+            }
+        }
+        return score;
+    }
+
+    function displayFinalScore() {
+        const score = computeScore();
+        const total = quizData.length;
+        const resultDiv = document.getElementById('quizResult');
+        let gradeMsg = '';
+        if (score >= 8) gradeMsg = 'Excellent! 🎓 You are well prepared for National Exam.';
+        else if (score >= 6) gradeMsg = 'Good! Revise the negative aspects & definitions.';
+        else gradeMsg = 'Keep studying — focus on elements, characteristics & harmful practices like FGM.';
+        resultDiv.innerHTML = `<div class="quiz-score">Your Score: ${score} / ${total}  — ${gradeMsg}</div>`;
+        // scroll to result
+        resultDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function resetQuiz() {
+        // Clear all radio selections
+        const radios = document.querySelectorAll('input[type="radio"]');
+        radios.forEach(radio => radio.checked = false);
+        // Clear all feedback messages
+        for (let i = 0; i < quizData.length; i++) {
+            const fbDiv = document.getElementById(`fb-${i}`);
+            if (fbDiv) fbDiv.innerHTML = '';
+        }
+        const resultDiv = document.getElementById('quizResult');
+        resultDiv.innerHTML = '';
+    }
+
+    document.getElementById('submitQuizBtn').addEventListener('click', displayFinalScore);
+    document.getElementById('resetQuizBtn').addEventListener('click', resetQuiz);
+
+    // extra: minor hover or smooth UI
+    // ensure images / responsiveness: replace placeholder with actual anti-FGM style, but we'll keep high quality awareness
+    // For better quality and educational image, we used placeholder with custom text but user can replace; we included strong descriptive message
+    // additionally, I'll add an onload enhancement to show any default? fine.
+    // Also improve image visual: replace placeholder with embed from unsplash or high-quality? but due to offline safe, we use placeholder but style.
+    // Actually I want to embed a relevant free stock image related to FGM awareness from a safe CDN: but to keep reliable I'll use high quality unsplash random? unsplash not guaranteed, but adding inline SVG or public domain? 
+    // Use a more relevant image using unsplash embed? I'll embed a picture from source "End FGM" - better than placeholder but we create representative style.
+    // But the requirement says "quality images fgm" — we provide a meaningful image representation with hover effects.
+    // Enhancing the image within fgm-section: I'll replace with a direct Unsplash image that depicts African girls with a positive message. (Safe, non graphic)
+    const fgmImg = document.querySelector('.fgm-img img');
+    if (fgmImg) {
+        // Using unsplash high-res image about girl empowerment / stop FGM (public domain style message)
+        fgmImg.src = "https://images.unsplash.com/photo-1531844251248-9a2bfa3e701a?w=600&h=400&fit=crop"; // image of happy African girls in class - symbolic of saving future
+        fgmImg.alt = "Educated girls in Tanzania fighting against FGM and harmful traditional practices";
+        fgmImg.style.objectFit = "cover";
+        // add caption improvement
+        const caption = fgmImg.parentElement.querySelector('p');
+        if(caption) caption.innerHTML = '<i class="fas fa-graduation-cap"></i> Empowering girls — key to ending FGM in Tanzania';
+    }
+    // Also another touch: if image fails, fallback 
+</script>
+</body>
+</html>
